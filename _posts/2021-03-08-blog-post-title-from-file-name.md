@@ -1,10 +1,10 @@
-## Blog Post Title From First Header
+## City Batting Cages at Playfields Park
 
-Due to a plugin called `jekyll-titles-from-headings` which is supported by GitHub Pages by default. The above header (in the markdown file) will be automatically used as the pages title.
+Cages currently closed for the season.
 
-If the file does not start with a header, then the post title will be derived from the filename.
+Price is $15 for 15m.  4 pitching speeds available - Slow, Medium, Medium/Fast, Fast.  BYO Bat, Helmet
 
-This is a sample blog post. You can talk about all sorts of fun things here.
+Up to date information posted here by the City of Davis https://www.cityofdavis.org/city-hall/parks-and-community-services/sports/batting-cages
 
 ---
 
